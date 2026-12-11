@@ -1,0 +1,32 @@
+{
+  "fetchedAt": "2026-12-11T15:28:06.535Z",
+  "csv": {
+    "url": "https://static.stlouis-mo.gov/open-data/SLDC/REAL-ESTATE/LRA_INVENTORY_AVAILABLE.csv",
+    "fetchedAt": "2026-12-11T15:28:06.535Z",
+    "rows": 9198,
+    "ids": 9197,
+    "bytes": 1758968,
+    "sha256": "5ef203a9cbad3596b9c70c76ae9b4ad411858187f1af4728b6515778cda23869"
+  },
+  "values": {
+    "fetchedAt": "2026-12-11T15:28:06.535Z",
+    "count": 9197,
+    "bytes": 451606,
+    "sha256": "5bd2700d69b74d4724450dfbdae9bb04dcc371690dffbef5b4935a1d7e92ddb1"
+  },
+  "outlinesNew": {
+    "fetchedAt": "2026-12-11T15:28:06.535Z",
+    "count": 0,
+    "bytes": 2,
+    "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "asked": 1,
+    "requests": 1,
+    "error": null
+  },
+  "outlinesAll": {
+    "fetchedAt": "2026-12-11T15:28:06.535Z",
+    "count": 9196,
+    "bytes": 2770484,
+    "sha256": "cdb2cf86e299e41e4c7dba3de0b0a75e279eadad6c7ffc1160d483d4580c97b2"
+  }
+}
