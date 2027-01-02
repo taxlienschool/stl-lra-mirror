@@ -1,0 +1,33 @@
+{
+  "fetchedAt": "2027-01-02T06:51:17.330Z",
+  "csv": {
+    "url": "https://static.stlouis-mo.gov/open-data/SLDC/REAL-ESTATE/LRA_INVENTORY_AVAILABLE.csv",
+    "fetchedAt": "2027-01-02T06:51:17.330Z",
+    "rows": 9181,
+    "ids": 9180,
+    "bytes": 1755823,
+    "sha256": "701a09348528ebc3494223b59c6ceb71bfa683ecc61792787cc430876c0220de"
+  },
+  "values": {
+    "fetchedAt": "2026-12-29T07:28:32.492Z",
+    "count": 9180,
+    "bytes": 450762,
+    "sha256": "b0f0bff37eed712a8b0a9a9521f692b484013738fcb1bfa1107002a74a80ff7c",
+    "error": "parcel layer error: {\"code\":500,\"message\":\"Service St_Louis_Parcels/MapServer not started \",\"details\":[]}"
+  },
+  "outlinesNew": {
+    "fetchedAt": "2027-01-02T06:51:17.330Z",
+    "count": 0,
+    "bytes": 2,
+    "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "asked": 1,
+    "requests": 0,
+    "error": "parcel layer error: {\"code\":500,\"message\":\"Service St_Louis_Parcels/MapServer not started \",\"details\":[]}"
+  },
+  "outlinesAll": {
+    "fetchedAt": "2027-01-02T06:51:17.330Z",
+    "count": 9179,
+    "bytes": 2765902,
+    "sha256": "20f0b8b7e88df9047f92c04006d50b40f9183baf45ca0fa54d814ec07dcf3579"
+  }
+}
